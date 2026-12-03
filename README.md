@@ -1,0 +1,5 @@
+[![make.fun · u-kiencx-seven-day-desk-break-plan-ca8b5309](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
+[![rank](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309/tanakatsu33/desk-break-repo/rank.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
+[![reward](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309/tanakatsu33/desk-break-repo/reward.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
+
+A seven-day, five-minutes-a-day, no-equipment desk-break plan that targets the neck and shoulders, eyes, posture, back, wrists, hips and legs, and breathing, written to `entry.txt` by `main.ts`.
